@@ -14,7 +14,7 @@ require (
 	github.com/go-playground/universal-translator v0.18.2 // indirect
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
-	github.com/nexssp/flow v0.139.4 // indirect
+	github.com/nexssp/flow v0.140.0 // indirect
 	github.com/nexssp/validation v0.7.2 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
